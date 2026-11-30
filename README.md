@@ -25,13 +25,15 @@
 
 <br/><br/>
 
+**Native Android Developer** · Kotlin &amp; Jetpack Compose · Abbottabad, Pakistan · Open to freelance work &amp; collaboration
+
 </div>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## ⚡ Who I Am
 
-I am **Danial Ahmed** (`@danycli`), a Computer Science student based in Abbottabad, Pakistan. My focus sits at the intersection of **low-level systems logic, native application engineering, and intentional visual design**.
+I am **Danial Ahmed** (`@danycli`), a Computer Science student based in Abbottabad, Pakistan, and a **native Android developer** — Kotlin, Jetpack Compose and Material 3 are my main craft, backed by desktop and systems work in C#, Java and C/C++. My focus sits at the intersection of **low-level systems logic, native application engineering, and intentional visual design**.
 
 I don’t treat code as an isolated exercise in syntax, nor design as cosmetic decoration. To me, software is a single unified discipline:
 
@@ -58,7 +60,7 @@ I don’t treat code as an isolated exercise in syntax, nor design as cosmetic d
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 🛠️ Technical Arsenal
 
@@ -98,7 +100,7 @@ Kotlin  •  C# (.NET 8)  •  Java  •  C  •  C++  •  Python  •  JavaScr
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -346,7 +348,7 @@ A curated selection of applications representing technical depth, original inter
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 🔬 Current Focus & Active Exploration
 
@@ -356,7 +358,7 @@ A curated selection of applications representing technical depth, original inter
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 🧠 How I Build
 
@@ -380,32 +382,32 @@ A curated selection of applications representing technical depth, original inter
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 📊 Engineering Analytics
 
-Curated metrics from verified endpoints reflecting active development, commit streaks, and technical breadth.
+Live metrics reflecting active development, commit streaks, and technical breadth.
 
 <div align="center">
 
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://gha-stats-personal.vercel.app/api?username=danycli&show_icons=true&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true&count_private=true" alt="Danial Ahmed GitHub Stats" height="195" />
+      <img src="https://github-readme-stats.vercel.app/api?username=danycli&show_icons=true&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true" alt="Danial Ahmed GitHub Stats" height="195" />
     </td>
     <td align="center" valign="middle">
-      <img src="https://gha-stats-personal.vercel.app/api/top-langs/?username=danycli&layout=compact&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Languages" height="195" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danycli&layout=compact&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Languages" height="195" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://github-readme-streak-stats-phi-hazel.vercel.app/?user=danycli&theme=dark&hide_border=true&border_radius=12&background=0d1117&stroke=30363d&ring=58a6ff&fire=79c0ff&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=58a6ff&sideNums=c9d1d9&dates=8b949e" width="100%" alt="Contribution Streak" />
+<img src="https://streak-stats.demolab.com?user=danycli&theme=dark&hide_border=true&border_radius=12&background=0d1117&stroke=30363d&ring=58a6ff&fire=79c0ff&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=58a6ff&sideNums=c9d1d9&dates=8b949e" width="100%" alt="Contribution Streak" />
 
 <br/><br/>
 
-<details>
+<details open>
   <summary><b>🏆 Achievement Trophy Showcase</b></summary>
   <br/>
   <div align="center">
@@ -427,7 +429,7 @@ Curated metrics from verified endpoints reflecting active development, commit st
 
 <br/>
 
-<img src="assets/profile/divider.svg" width="100%" />
+<img src="assets/profile/divider.svg" alt="" width="100%" />
 
 ## 🤝 Connect
 
@@ -453,6 +455,20 @@ Open to technical collaboration, systems discussions, and creative software expe
   <img src="https://img.shields.io/badge/Stack_Overflow-danycli-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
 </a>
 &nbsp;&nbsp;
+<a href="https://www.fiverr.com/dany_sahibzada">
+  <img src="https://img.shields.io/badge/Fiverr-dany__sahibzada-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.upwork.com/freelancers/~0100d330259fd04e42">
+  <img src="https://img.shields.io/badge/Upwork-Danial_Ahmed-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+</a>
+&nbsp;&nbsp;
+<a href="https://danycli.dev">
+  <img src="https://img.shields.io/badge/Portfolio-danycli.dev-58a6ff?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+</a>
+
+<br/><br/>
+
 <a href="https://www.instagram.com/un_available_ds/">
   <img src="https://img.shields.io/badge/Instagram-un__available__ds-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
