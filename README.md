@@ -393,7 +393,7 @@ Live metrics reflecting active development, commit streaks, and technical breadt
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=danycli&show_icons=true&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&ring_color=58a6ff&include_all_commits=true" alt="Danial Ahmed GitHub Stats" height="195" />
+      <img src="assets/profile/stats-card.svg" alt="Danial Ahmed GitHub Stats" height="195" />
     </td>
     <td align="center" valign="middle">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danycli&layout=compact&theme=vision-friendly-dark&hide_border=true&border_radius=12&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top Languages" height="195" />
