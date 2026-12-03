@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-labelledby="titleId descId">
+  <title id="titleId">Danial Ahmed's GitHub Stats, Rank: C+</title>
+  <desc id="descId">Total Stars Earned: 6, Total Commits: 270, Total PRs: 2, Total Issues: 11, Public Repositories: 15</desc>
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#79c0ff" />
+    </linearGradient>
+  </defs>
+  <style>
+    .header { font: 600 17px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
+    .stat { font: 600 13.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .value { font: 700 13.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .rank { font: 800 21px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
+    .note { font: 400 9.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <text x="25" y="36" class="header">Danial Ahmed's GitHub Stats</text>
+
+  <!-- Total Stars -->
+  <g transform="translate(25,58)" fill="#79c0ff">
+    <path transform="scale(0.72)" d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64l1.5-6.45-5-4.36 6.6-.57L12 2z"/>
+  </g>
+  <text x="49" y="71" class="stat">Total Stars Earned:</text>
+  <text x="348" y="71" class="value">6</text>
+
+  <!-- Total Commits -->
+  <g transform="translate(25,83)" stroke="#79c0ff" fill="none" stroke-width="1.8">
+    <circle cx="8" cy="8" r="3.4" fill="#0d1117"/>
+    <path d="M11.4 8 H18 M-2 8 H4.6" stroke-linecap="round"/>
+  </g>
+  <text x="49" y="96" class="stat">Total Commits:</text>
+  <text x="348" y="96" class="value">270</text>
+
+  <!-- Total PRs -->
+  <g transform="translate(25,108)" stroke="#79c0ff" fill="none" stroke-width="1.8">
+    <circle cx="5" cy="3.5" r="2.3" fill="#0d1117"/>
+    <circle cx="5" cy="12.5" r="2.3" fill="#0d1117"/>
+    <circle cx="13" cy="12.5" r="2.3" fill="#0d1117"/>
+    <path d="M5 5.8 V10.2 M13 10.2 V7 a2.5 2.5 0 0 0 -2.5 -2.5 H8"/>
+  </g>
+  <text x="49" y="121" class="stat">Total PRs:</text>
+  <text x="348" y="121" class="value">2</text>
+
+  <!-- Total Issues -->
+  <g transform="translate(25,133)" stroke="#79c0ff" fill="none" stroke-width="1.8">
+    <circle cx="8" cy="8" r="6.2"/>
+    <circle cx="8" cy="8" r="1.1" fill="#79c0ff" stroke="none"/>
+  </g>
+  <text x="49" y="146" class="stat">Total Issues:</text>
+  <text x="348" y="146" class="value">11</text>
+
+  <!-- Public Repositories -->
+  <g transform="translate(25,158)" fill="#79c0ff">
+    <path transform="scale(0.68)" d="M4 3a2 2 0 0 1 2-2h13v20H6a2 2 0 0 1-2-2V3zm2 0v14h13V3H6zm1.5 2.5L10 7.2 12.5 5.5V11L10 9.3 7.5 11V5.5z"/>
+  </g>
+  <text x="49" y="171" class="stat">Public Repositories:</text>
+  <text x="348" y="171" class="value">15</text>
+
+  <!-- Rank ring -->
+  <circle cx="425" cy="92" r="42" fill="none" stroke="#30363d" stroke-width="5"/>
+  <circle cx="425" cy="92" r="42" fill="none" stroke="url(#ringGrad)" stroke-width="5" stroke-linecap="round" stroke-dasharray="171 264" transform="rotate(-90 425 92)"/>
+  <text x="425" y="100" text-anchor="middle" class="rank">C+</text>
+  <text x="425" y="152" text-anchor="middle" class="note">snapshot · Nov 2026</text>
+</svg>
