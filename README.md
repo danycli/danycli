@@ -108,6 +108,11 @@ An Android app that counts the short videos you scroll past, and stops the feed 
   </picture>
 </p>
 
+<p align="center">
+<a href="https://github.com/danycli"><img src="assets/profile/activity-year.webp" alt="1,440 contributions in 2026, active on 327 days. The busiest month was July with 193." width="49%"></a>
+<a href="https://github.com/danycli?tab=repositories"><img src="assets/profile/activity-languages.webp" alt="Top languages by code: Kotlin 47.0%, Java 33.2%, C# 12.6%, HTML 3.9%, C 1.5%, other 1.8%" width="49%"></a>
+</p>
+
 ## Let's build something
 
 Have an app idea, or a tool that could work better? Message me on [LinkedIn](https://www.linkedin.com/in/danial-ahmed-92b908376/), or hire me on [Fiverr](https://www.fiverr.com/dany_sahibzada) or [Upwork](https://www.upwork.com/freelancers/~0100d330259fd04e42).
