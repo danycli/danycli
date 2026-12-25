@@ -18,6 +18,8 @@ Hi, I'm **Danial**, a Computer Science student at COMSATS University Islamabad, 
 <a href="https://github.com/danycli"><img src="assets/profile/win-streak.webp" alt="GitHub contribution streak of more than 300 days, started 15 February 2026" width="49%"></a>
 </p>
 
+<a href="https://github.com/danycli"><img src="assets/profile/trophies.webp" alt="Trophy cabinet. Gold S rank: contributions and languages. Silver B rank: repositories, issues and experience. Bronze C rank: stars, followers and pull requests." width="100%"></a>
+
 ## Featured projects
 
 <a href="https://www.assignly.site"><img src="assets/profile/assignly.webp" alt="Assignly on Windows, showing classes, attendance and CGPA, next to its Android sign-in screen" width="100%"></a>
@@ -81,34 +83,6 @@ An Android app that counts the short videos you scroll past, and stops the feed 
 <h3><a href="https://github.com/danycli/Bluetooth-Chatting-System">B-Chat</a></h3>
 <p>A messenger for nearby phones over Bluetooth. No internet and no server.</p>
 <p><code>Kotlin</code> <code>BLE</code> <code>Room</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/danycli/Vector-Flight"><img src="assets/profile/card-vector.webp" alt="Vector Flight gameplay, half Heaven and half Hell" width="100%"></a>
-<h3><a href="https://github.com/danycli/Vector-Flight">Vector Flight</a></h3>
-<p>An endless flyer through Heaven and Hell, each with its own obstacles.</p>
-<p><code>Java</code> <code>JavaFX</code> <code>Maven</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/danycli/Pac-Man"><img src="assets/profile/card-pacman.webp" alt="Pac-Man facing four ghosts" width="100%"></a>
-<h3><a href="https://github.com/danycli/Pac-Man">Pac-Man</a></h3>
-<p>The arcade classic with enemy AI, a skin shop and saved progress.</p>
-<p><code>Java</code> <code>JavaFX</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/danycli/Islamic-Inheritance-Calculator"><img src="assets/profile/card-inheritance.webp" alt="The fixed shares one half, one quarter, one eighth, two thirds, one third and one sixth" width="100%"></a>
-<h3><a href="https://github.com/danycli/Islamic-Inheritance-Calculator">Islamic Inheritance Calculator</a></h3>
-<p>Works out each heir's share, including Awl cases and residue.</p>
-<p><code>C</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/danycli/DictionaryAttack"><img src="assets/profile/card-dictionary.webp" alt="A list of tried passwords where the last one is accepted" width="100%"></a>
-<h3><a href="https://github.com/danycli/DictionaryAttack">Dictionary Attack Lab</a></h3>
-<p>A teaching tool that shows how password attacks work, with its own test server.</p>
-<p><code>Java</code> <code>JavaFX</code> <code>Node.js</code></p>
 </td>
 </tr>
 </table>
