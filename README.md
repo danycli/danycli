@@ -18,8 +18,6 @@ Hi, I'm **Danial**, a Computer Science student at COMSATS University Islamabad, 
 <a href="https://github.com/danycli"><img src="assets/profile/win-streak.webp" alt="GitHub contribution streak of more than 300 days, started 15 February 2026" width="49%"></a>
 </p>
 
-<a href="https://github.com/danycli"><img src="assets/profile/trophies.webp" alt="Trophy cabinet. Gold S rank: contributions and languages. Silver B rank: repositories, issues and experience. Bronze C rank: stars, followers and pull requests." width="100%"></a>
-
 ## Featured projects
 
 <a href="https://www.assignly.site"><img src="assets/profile/assignly.webp" alt="Assignly on Windows, showing classes, attendance and CGPA, next to its Android sign-in screen" width="100%"></a>
@@ -112,6 +110,8 @@ An Android app that counts the short videos you scroll past, and stops the feed 
 <a href="https://github.com/danycli"><img src="assets/profile/activity-year.webp" alt="1,440 contributions in 2026, active on 327 days. The busiest month was July with 193." width="49%"></a>
 <a href="https://github.com/danycli?tab=repositories"><img src="assets/profile/activity-languages.webp" alt="Top languages by code: Kotlin 47.0%, Java 33.2%, C# 12.6%, HTML 3.9%, C 1.5%, other 1.8%" width="49%"></a>
 </p>
+
+<img src="assets/profile/activity-trophies.webp" alt="Trophies. S rank: 1,400+ contributions and 11 languages. B rank: 16 public repositories, 11 issues, on GitHub since 2025. C rank: 6 stars, 9 followers and 6 pull requests." width="100%">
 
 ## Let's build something
 
