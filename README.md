@@ -1,4 +1,4 @@
-<img src="assets/profile/hero.webp" alt="Danial Ahmed. Native apps for Android and Windows. 1st prize, Tech Fusion 2026." width="100%">
+<img src="assets/profile/hero.webp" alt="Danial Ahmed. Native apps for Android and Windows." width="100%">
 
 <p align="center">
 <a href="https://danycli.dev"><img src="assets/profile/link-portfolio.svg" alt="Portfolio" height="40"></a>
@@ -110,11 +110,11 @@ An Android app that counts the short videos you watch, and closes the feed when 
 </p>
 
 <p align="center">
-<a href="https://github.com/danycli"><img src="assets/profile/activity-year.webp" alt="1,500 contributions in 2026, active on 328 days. The busiest month was December with 239." width="49%"></a>
-<a href="https://github.com/danycli?tab=repositories"><img src="assets/profile/activity-languages.webp" alt="Top languages by code: Kotlin 49.5%, Java 31.4%, C# 11.9%, HTML 3.7%, C 1.4%, other 2.1%" width="49%"></a>
+<a href="https://github.com/danycli"><img src="https://raw.githubusercontent.com/danycli/danycli/profile-cards/contributions.svg" alt="My GitHub contributions in the last 12 months, by month" width="49%"></a>
+<a href="https://github.com/danycli?tab=repositories"><img src="https://raw.githubusercontent.com/danycli/danycli/profile-cards/languages.svg" alt="My top languages by share of code" width="49%"></a>
 </p>
 
-<img src="assets/profile/activity-trophies.webp" alt="Trophies. S rank: 1,500+ contributions and 12 languages. B rank: 16 public repositories, 11 issues, on GitHub since 2025. C rank: 7 stars, 9 followers and 6 pull requests." width="100%">
+<img src="https://raw.githubusercontent.com/danycli/danycli/profile-cards/trophies.svg" alt="My GitHub trophies for contributions, languages, repositories, issues, experience, stars, followers and pull requests" width="100%">
 
 ## Let's build something
 
